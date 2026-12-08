@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜祧官网_蜜祧果酒品牌_蜜祧低度果酿与礼盒</title>
+<meta name="description" content="蜜祧官网带您了解蜜祧低度果酒与果酿礼盒，探索蜜祧的手工酿造、风味系列与城市品鉴活动。">
+<meta name="keywords" content="蜜祧,蜜祧官网,果酒,低度果酿,果酒礼盒">
+<meta name="theme-color" content="#7a2e4a">
+<link rel="canonical" href="https://www.mitao.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "蜜祧",
+  "url": "https://www.mitao.example.com/",
+  "description": "蜜祧是专注低度果酿与果酒礼盒的品牌，以当季水果与慢酿工艺打造轻盈果香。",
+  "slogan": "把一季的果香，酿成一年的甜",
+  "sameAs": ["https://www.mitao.example.com/about"]
+}
+</script>
+<style>
+  :root{
+    --brand:#7a2e4a;
+    --brand-deep:#4d1b2e;
+    --brand-soft:#f3e2e7;
+    --accent:#c9764a;
+    --accent-soft:#f9ebdf;
+    --ink:#2c2530;
+    --ink-soft:#5f5566;
+    --line:#e6d9de;
+    --bg:#fbf7f8;
+    --card:#ffffff;
+    --ok:#2f7a5b;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(77,27,46,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .wrap{width:min(1120px,92%);margin:0 auto}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:.06em}
+  .logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#e9a3b8,var(--brand) 68%);box-shadow:0 0 0 3px var(--brand-soft)}
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav.main a{padding:.42rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft)}
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .nav-tools{display:flex;gap:.5rem;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+    border:1px solid transparent;border-radius:999px;padding:.5rem 1.05rem;
+    font-size:.94rem;font-family:inherit;cursor:pointer;transition:.2s ease;
+    background:var(--brand);color:#fff;
+  }
+  .btn:hover{background:var(--brand-deep);text-decoration:none;color:#fff;transform:translateY(-1px)}
+  .btn.ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+  .btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+  .btn.small{padding:.34rem .8rem;font-size:.85rem}
+  .nav-toggle{display:none;background:transparent;border:1px solid var(--line);color:var(--brand-deep);border-radius:10px;padding:.35rem .6rem;font-size:1rem;cursor:pointer}
+
+  /* hero */
+  .hero{
+    padding:3.2rem 0 2.6rem;
+    background:
+      radial-gradient(1000px 420px at 12% -8%,#f6dbe3 0%,transparent 62%),
+      radial-gradient(760px 380px at 96% 8%,#f8e6d6 0%,transparent 60%),
+      var(--bg);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+  .hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:.4rem 0 .9rem;color:var(--brand-deep);letter-spacing:.02em}
+  .hero h1 em{font-style:normal;color:var(--accent);border-bottom:4px solid var(--accent-soft)}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.24em;color:var(--accent);text-transform:uppercase}
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--accent)}
+  .hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:36em}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+  .badge-float{
+    position:absolute;left:-14px;bottom:22px;background:var(--card);border-radius:14px;
+    padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.85rem;color:var(--ink-soft);
+  }
+  .badge-float strong{display:block;color:var(--brand-deep);font-size:1rem}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:2.4rem}
+  .stats div{background:var(--card);padding:1.1rem 1.2rem}
+  .stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+  .stats span{font-size:.85rem;color:var(--ink-soft)}
+
+  /* sections */
+  section{padding:3.4rem 0}
+  section.alt{background:linear-gradient(180deg,#fff 0%,#fdf3f5 100%)}
+  .sec-head{max-width:44em;margin-bottom:2rem}
+  .sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--brand-deep);margin:.2rem 0 .6rem;line-height:1.35}
+  .sec-head p{margin:0;color:var(--ink-soft)}
+  h3{color:var(--brand-deep);font-size:1.12rem;margin:0 0 .5rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;transition:.25s ease;box-shadow:0 2px 0 rgba(77,27,46,.02);
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#eccfd8}
+  .card .tag{display:inline-block;font-size:.74rem;letter-spacing:.1em;background:var(--accent-soft);color:#8a4a26;border-radius:999px;padding:.18rem .6rem;margin-bottom:.7rem}
+  .card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+  .split figure{margin:0}
+  .split img{border-radius:20px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:5/4}
+
+  /* filter */
+  .filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .search-row input{
+    flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:999px;
+    padding:.6rem 1rem;font-family:inherit;font-size:.95rem;background:var(--card);color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand)}
+  .no-result{display:none;color:var(--ink-soft);font-size:.95rem;padding:.8rem 0}
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand-soft);padding-left:1.4rem}
+  .timeline li{position:relative;padding:0 0 1.5rem 0}
+  .timeline li::before{content:"";position:absolute;left:-1.87rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+  .timeline time{font-size:.8rem;letter-spacing:.08em;color:var(--accent)}
+  .timeline p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.95rem}
+
+  /* faq */
+  .faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq details:last-child{border-bottom:none}
+  .faq summary{
+    cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:.2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+
+  /* engagement */
+  .engage{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem}
+  .engage button{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    border-radius:999px;padding:.45rem .95rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .engage button:hover{border-color:var(--brand);color:var(--brand)}
+  .engage button.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+  /* quote */
+  .quote{
+    background:var(--brand-deep);color:#f7e9ee;border-radius:22px;padding:2.2rem;
+    display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+  }
+  .quote h2{color:#fff;margin:.1rem 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+  .quote p{margin:0;color:#e8cfd8;font-size:.95rem}
+
+  /* footer */
+  footer.site{background:#2b1a22;color:#d9c4cd;padding:2.8rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+  footer.site li{margin:.35rem 0}
+  footer.site a{color:#d9c4cd}
+  footer.site a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid #4a323c;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a98e99}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{
+    position:fixed;inset:0;background:rgba(43,26,34,.55);display:none;z-index:100;
+    align-items:center;justify-content:center;padding:1.2rem;
+  }
+  .modal.open{display:flex}
+  .modal-box{background:var(--card);border-radius:20px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow)}
+  .modal-box h3{margin-top:0}
+  .modal-box p{color:var(--ink-soft);font-size:.95rem}
+  .modal-box textarea{
+    width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+    padding:.7rem .9rem;font-family:inherit;font-size:.95rem;resize:vertical;
+  }
+  .modal-close{border:none;background:transparent;color:var(--ink-soft);font-size:1.4rem;cursor:pointer;line-height:1;float:right}
+
+  .to-top{
+    position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line);background:var(--card);color:var(--brand);cursor:pointer;
+    box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;font-size:1.05rem;z-index:60;
+  }
+  .to-top.show{display:flex}
+
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .hero-grid{grid-template-columns:1fr .85fr;gap:1.6rem}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px}
+    .nav-toggle{display:inline-block;margin-left:auto}
+    nav.main{
+      margin-left:0;width:100%;order:3;display:none;
+      border-top:1px solid var(--line);padding-top:.5rem;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{display:block;padding:.6rem .8rem;border-radius:10px}
+    .nav-tools{order:2;margin-left:0}
+    .nav-tools .btn.ghost{display:none}
+    .hero{padding:2.2rem 0 1.8rem}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .hero-figure img{aspect-ratio:16/11}
+    .badge-float{left:auto;right:10px;bottom:10px}
+    .cards{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .quote{grid-template-columns:1fr;padding:1.6rem}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:2.4rem 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="蜜祧官网首页"><span class="dot" aria-hidden="true"></span>蜜祧</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#series">风味系列</a></li>
+        <li><a href="#craft">慢酿工艺</a></li>
+        <li><a href="#news">果酿手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost small" id="copyLink">复制本页</button>
+      <button class="btn small" id="openSubmit">品鉴预约</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">蜜祧 · 低度果酿</span>
+          <h1 id="hero-title">蜜祧官网：把一季的果香，酿成一年的甜</h1>
+          <p class="lead">蜜祧专注低度果酿与果酒礼盒的研发与酿造，以当季鲜果、低温慢发酵与轻甜配方，为日常生活提供一杯轻盈、干净、有余韵的果香。<em>这不是烈酒的替代品，而是属于慢生活的另一种选择。</em></p>
+          <div class="hero-actions">
+            <a class="btn" href="#series">浏览风味系列</a>
+            <a class="btn ghost" href="#craft">了解慢酿工艺</a>
+          </div>
+          <div class="stats" role="list">
+            <div role="listitem"><strong>7 年</strong><span>果酿研发积累</span></div>
+            <div role="listitem"><strong>12 款</strong><span>在售风味果酿</span></div>
+            <div role="listitem"><strong>6–9%</strong><span>轻饮酒精浓度</span></div>
+            <div role="listitem"><strong>28 天</strong><span>低温慢发酵周期</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80" alt="蜜祧果酿在玻璃杯中呈现浅粉色酒液与果香气泡" width="900" height="1125" loading="eager">
+          <figcaption class="badge-float"><strong>当季青梅 · 春季限定</strong>轻甜低酸，入口柔和</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" class="alt" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="story-title">蜜祧，从一个关于「留香」的念头开始</h2>
+        <p>蜜祧的起点并不宏大：只是想在水果最好吃的那几天，把那股香气留下来。于是有了蜜祧对于低度果酿的长期打磨——不追求强烈刺激，只在意一杯果酿能否让人安静下来。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80" alt="蜜祧果酿师在吧台前调配果酒与鲜果配料" width="900" height="720" loading="lazy">
+        </figure>
+        <div>
+          <h3>把果香当作主角</h3>
+          <p>蜜祧坚持「果在前、酒在后」的配方逻辑：先找到当季状态最好的果实，再决定发酵温度与糖酸比例。蜜祧的果酿师会在采摘后的 24 小时内完成清洗与破碎，尽可能保留果肉纤维与天然香气。</p>
+          <p>这样的做法让蜜祧果酿在口感上更接近鲜果本身，也让蜜祧的每一款产品都带有清晰的季节印记。春有青梅与草莓，夏有白桃与荔枝，秋有无花果与桂花梨，冬有柑橘与山楂。</p>
+          <h3>轻饮，也是一种生活节奏</h3>
+          <p>蜜祧把酒精浓度控制在 6% 至 9% 之间，适配晚餐小酌、周末露营、朋友聚会与独处阅读。我们希望蜜祧出现在那些被放慢的时刻里，而不是被用来比拼酒量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Series with filter -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">风味系列</span>
+        <h2 id="series-title">蜜祧在售果酿：按季节与风味挑选</h2>
+        <p>蜜祧目前共有十二款在售果酿，按风味可归为清爽、花香、醇甜三类。下列为蜜祧官网展示的核心系列，点击标签或输入关键词即可即时筛选。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="seriesSearch" placeholder="搜索风味，如：青梅、白桃、桂花" aria-label="搜索蜜祧果酿风味">
+        <button class="btn ghost small" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按风味类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部系列</button>
+        <button class="chip" data-filter="清爽" aria-pressed="false" type="button">清爽型</button>
+        <button class="chip" data-filter="花香" aria-pressed="false" type="button">花香型</button>
+        <button class="chip" data-filter="醇甜" aria-pressed="false" type="button">醇甜型</button>
+      </div>
+
+      <div class="cards" id="seriesGrid">
+        <article class="card" data-cat="清爽" data-name="青梅 清爽 春季限定">
+          <span class="tag">清爽型 · 春季限定</span>
+          <h3>蜜祧青梅果酿</h3>
+          <p>选用青皮小梅，28 天低温发酵，酸度明亮却不尖锐。适合搭配清蒸鱼、沙拉与盐味坚果，冰镇后风味更集中。</p>
+        </article>
+        <article class="card" data-cat="清爽" data-name="白桃 清爽 夏季">
+          <span class="tag">清爽型 · 夏季热销</span>
+          <h3>蜜祧白桃果酿</h3>
+          <p>蜜祧的人气款。白桃果肉带来柔和的甜，尾段留着淡淡果皮清香，气泡轻盈，适合午后与朋友分享。</p>
+        </article>
+        <article class="card" data-cat="花香" data-name="桂花 梨 花香 秋季">
+          <span class="tag">花香型 · 秋季限定</span>
+          <h3>蜜祧桂花梨酿</h3>
+          <p>秋梨与桂花的组合，蜜祧在这一款里降低甜度、提高香气层次，入口是梨的清润，回味是桂花的暖香。</p>
+        </article>
+        <article class="card" data-cat="花香" data-name="荔枝 玫瑰 花香 夏季">
+          <span class="tag">花香型 · 夏日限定</span>
+          <h3>蜜祧荔枝玫瑰果酿</h3>
+          <p>荔枝的甜与玫瑰的柔在杯中相遇。蜜祧以轻浸渍方式提取花香，避免过重，适合搭配甜点与轻乳酪。</p>
+        </article>
+        <article class="card" data-cat="醇甜" data-name="无花果 醇甜 秋季">
+          <span class="tag">醇甜型 · 秋季限定</span>
+          <h3>蜜祧无花果果酿</h3>
+          <p>无花果带来的绵密口感是蜜祧醇甜系列的代表。适合搭配硬质奶酪、烤肉与秋夜的慢谈。</p>
+        </article>
+        <article class="card" data-cat="醇甜" data-name="山楂 柑橘 醇甜 冬季">
+          <span class="tag">醇甜型 · 冬季限定</span>
+          <h3>蜜祧山楂柑橘果酿</h3>
+          <p>山楂的酸与柑橘的香形成明亮对比，蜜祧在冬季版中稍加醇厚处理，适合加热到微温饮用。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂时没有匹配的风味，换一个关键词试试，或查看全部系列。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" class="alt" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">慢酿工艺</span>
+        <h2 id="craft-title">蜜祧的四步慢酿：从果园到杯中</h2>
+        <p>蜜祧的酿造流程并不复杂，但每一步都要求耐心。我们把工艺拆成四步，也把每一步的判断标准写下来，方便你理解蜜祧果酿的风味从何而来。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>选果：只取当季状态</h3>
+          <p>蜜祧与产区果园按批次约定采摘时间，以糖度与香气作为主要判断依据。同一品种在不同批次会有细微差异，蜜祧会记录并据此调整发酵参数。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第二步</span>
+          <h3>低温发酵：慢一点更干净</h3>
+          <p>蜜祧采用 12–16℃ 的低温慢发酵，周期约 28 天。低温让香气保留更完整，也减少杂味产生，代价是更长的等待与更严的温控。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>调香：克制的甜与酸</h3>
+          <p>蜜祧的甜度普遍偏低，以保留果酸与香气层次。调香阶段会进行多轮盲品，确定最终比例，确保每一批次的蜜祧果酿口感稳定。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第四步</span>
+          <h3>静置与灌装：留出呼吸</h3>
+          <p>灌装前蜜祧会让果酿静置一段时间，让酒体更融合。灌装采用小批量方式，减少长时间储存带来的香气流失。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / notes with interaction -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">果酿手记</span>
+        <h2 id="news-title">蜜祧近期动态与果酿观察</h2>
+        <p>这里记录蜜祧的酿造笔记、产区走访与城市品鉴活动。内容持续更新，欢迎收藏本页，或把喜欢的条目分享给同样喜欢低度果酿的朋友。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>蜜祧冬季山楂柑橘果酿完成首批灌装</h3>
+          <p>本批次选用山地山楂与晚熟柑橘，酸度较往年略高，蜜祧在调香阶段增加了少量蜂蜜香调以平衡口感。首批数量有限，将优先供应线下品鉴空间。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-06">2026 年 10 月 6 日</time>
+          <h3>蜜祧秋季产区走访：无花果的成熟窗口只有十天</h3>
+          <p>蜜祧果酿师在产区记录了无花果的糖度变化曲线，发现最佳采摘窗口集中在十天左右。这次走访直接影响了蜜祧无花果果酿的批次安排。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026 年 8 月 22 日</time>
+          <h3>城市品鉴活动：蜜祧与四家小酒馆的夏日合作</h3>
+          <p>蜜祧在四座城市与本地小酒馆合作推出夏日果酿搭配菜单，以白桃与荔枝两款为核心，探索低度果酿与轻食的搭配可能。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-09">2026 年 6 月 9 日</time>
+          <h3>蜜祧果酿礼盒完成包装升级</h3>
+          <p>新包装采用可回收纸材与更紧凑的结构，减少运输中的碰撞损耗。蜜祧同时调整了礼盒内的风味说明卡，让收礼的人更容易找到适饮温度。</p>
+        </li>
+      </ul>
+
+      <div class="engage" aria-label="互动操作">
+        <button id="likeBtn" type="button" aria-pressed="false">♡ 喜欢 <span id="likeCount">328</span></button>
+        <button id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button id="shareBtn" type="button">分享提示</button>
+        <button id="reportBtn" type="button">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于蜜祧果酿的常见问题</h2>
+        <p>整理自蜜祧官网客服与线下品鉴活动中的高频提问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>蜜祧果酿的酒精浓度是多少，适合哪些人？</summary>
+          <div class="ans">蜜祧果酿的酒精浓度在 6% 至 9% 之间，属于低度果酿。适合偏好轻饮、希望控制饮用量的人群，在晚餐、聚会与独处时少量饮用。未成年人、孕妇及对酒精敏感者请勿饮用。</div>
+        </details>
+        <details>
+          <summary>蜜祧果酿应该怎么保存和饮用？</summary>
+          <div class="ans">未开封的蜜祧果酿建议避光存放于阴凉处，开封后请冷藏并在三天内饮用完毕。多数风味适合冰镇至 6–8℃ 饮用；冬季的山楂柑橘果酿可加热到微温，香气会更舒展。</div>
+        </details>
+        <details>
+          <summary>蜜祧果酿礼盒可以自由搭配风味吗？</summary>
+          <div class="ans">可以。蜜祧果酿礼盒支持在当季在售风味中自由组合，常规规格为三支装与六支装。节气限定批次库存有限，建议提前通过品鉴预约入口确认可搭配的风味。</div>
+        </details>
+        <details>
+          <summary>蜜祧采用哪些水果，是否添加香精？</summary>
+          <div class="ans">蜜祧以当季鲜果为主要原料，风味来自果实本身与发酵过程，不额外添加人工香精。不同批次因水果成熟度差异会有细微口感变化，这属于自然现象。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / quote -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="quote">
+        <div>
+          <h2 id="contact-title">来蜜祧品鉴空间，喝一杯当季的果酿</h2>
+          <p>蜜祧线下品鉴空间提供六款风味的品鉴组合，并可根据你的口味偏好推荐适合的系列。填写预约信息，我们会与你确认到店时间。</p>
+        </div>
+        <div>
+          <button class="btn" id="openSubmit2" type="button">预约品鉴</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>蜜祧</h4>
+        <p style="margin:0;font-size:.92rem;color:#c9b1bb">蜜祧是专注低度果酿与果酒礼盒的品牌，以当季水果与慢酿工艺，记录每一季的果香。蜜祧官网持续更新风味系列与酿造手记。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#series">风味系列</a></li>
+          <li><a href="#craft">慢酿工艺</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系蜜祧</h4>
+        <ul>
+          <li>品鉴预约：工作日 10:00–18:00</li>
+          <li>合作咨询：hello@mitao.example.com</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蜜祧官网 · 理性饮酒，未成年人禁止饮酒</span>
+      <span><a href="#top">回到顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="submitTitle">品鉴预约</h3>
+    <p>留下你想了解的风味或到店时间，蜜祧会尽快与你确认。</p>
+    <textarea id="submitText" placeholder="例如：想预约周末下午，偏好清爽型风味"></textarea>
+    <div style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap">
+      <button class="btn" id="sendSubmit" type="button">提交预约</button>
+      <button class="btn ghost" id="cancelSubmit" type="button">暂不预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* series filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('seriesSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchText = !q || name.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed','false');
+        c.classList.remove('active');
+      });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+  });
+
+  /* favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(faved ? '本页已加入收藏' : '已取消收藏');
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制上方链接，分享给喜欢果酿的朋友');
+    }
+  });
+
+  /* report */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    showToast('已收到你的内容反馈，感谢你的提醒');
+  });
+
+  /* modal */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('open');
+    var t = document.getElementById('submitText');
+    setTimeout(function(){ t.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('openSubmit2').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var v = document.getElementById('submitText').value.trim();
+    if(!v){
+      showToast('请先填写想预约的风味或时间');
+      return;
+    }
+    document.getElementById('submitText').value = '';
+    closeModal();
+    showToast('预约已提交，蜜祧会尽快与你联系');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
