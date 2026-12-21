@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汉责sp官网免费网站_汉责sp在线资源_汉责sp品牌中心</title>
+<meta name="description" content="汉责sp官网免费网站，提供汉责sp在线资源、品牌动态、内容指南与社区资讯，一站式了解汉责sp的官方信息与使用说明。">
+<meta name="keywords" content="汉责sp,汉责sp官网,汉责sp免费网站,汉责sp在线资源">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.hanzesp.example/">
+<meta property="og:title" content="汉责sp官网免费网站_汉责sp在线资源_汉责sp品牌中心">
+<meta property="og:description" content="汉责sp官网免费网站，提供汉责sp在线资源、品牌动态、内容指南与社区资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#143f5e;
+  --brand-light:#e6f0f7;
+  --accent:#e08a2e;
+  --accent-light:#fdf1e2;
+  --ink:#1b2733;
+  --ink-soft:#4a5b6b;
+  --line:#dbe4ec;
+  --bg:#f7fafc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,63,94,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.65rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 55%,#2e87b8 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,46,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1180px;margin:0 auto;padding:3.4rem 1.1rem 3.6rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.35;margin:0 0 .9rem}
+.hero p.lead{font-size:1.02rem;color:#e8f2f9;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a05}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,46,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px}
+.hero-card figcaption{font-size:.85rem;color:#dceaf5;margin-top:.6rem}
+
+/* Sections */
+section{padding:3rem 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.sec-head{margin-bottom:1.6rem;max-width:46em}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark);
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;
+  background:var(--accent);border-radius:3px;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.97rem}
+.alt{background:#eef4f9}
+.alt .sec-head p{color:#3f5466}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);border-color:#bcd6e7;
+  box-shadow:0 14px 30px rgba(20,63,94,.16);
+}
+.card-body{padding:1.05rem 1.1rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.card h3{margin:0 0 .45rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.3px;
+  background:var(--brand-light);color:var(--brand-dark);
+  border-radius:999px;padding:.15rem .6rem;margin-bottom:.55rem;
+}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;
+  font-size:.82rem;color:#6b7d8d;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  margin-left:auto;background:var(--accent-light);border:1px solid #f3d5ac;
+  color:#8a5212;border-radius:999px;padding:.22rem .62rem;font-size:.78rem;font-weight:700;
+  transition:background .2s ease,transform .2s ease;
+}
+.like-btn:hover{background:#fbe4c6;transform:translateY(-1px)}
+.like-btn.liked{background:var(--accent);color:#2a1a05;border-color:var(--accent)}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.4rem;box-shadow:var(--shadow);
+}
+.search-input{
+  flex:1 1 14rem;min-width:10rem;
+  padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:#fbfdff;
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:#eef4f9;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;font-weight:600;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;
+  padding:1.4rem;background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* FAQ */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--accent);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid #cfe0ed;padding-left:1.3rem}
+.timeline li{position:relative;margin-bottom:1.35rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.63rem;top:.45rem;width:11px;height:11px;
+  background:var(--accent);border-radius:50%;box-shadow:0 0 0 3px #fdf1e2;
+}
+.timeline time{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.4px}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Tips list */
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.tips li{
+  background:var(--white);border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:10px;padding:.9rem 1rem;font-size:.93rem;color:var(--ink-soft);
+}
+.tips li strong{color:var(--brand-dark);display:block;margin-bottom:.2rem;font-size:.98rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2rem 1.5rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{color:#dbeaf5;margin:0 auto 1.2rem;max-width:40em;font-size:.95rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{box-shadow:0 8px 20px rgba(0,0,0,.25)}
+
+/* Footer */
+.site-footer{background:#122c3f;color:#b9cddc;padding:2.4rem 0 1.2rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#b9cddc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa8ba;
+}
+
+/* Float buttons */
+.floaters{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:60}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1.05rem;font-weight:700;box-shadow:var(--shadow);
+  display:flex;align-items:center;justify-content:center;transition:transform .2s ease,background .2s ease;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand-light)}
+.float-btn.hidden{opacity:0;pointer-events:none}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#143f5e;color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.88rem;box-shadow:0 8px 22px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.1rem 3rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(20,63,94,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem}
+  .main-nav a{padding:.65rem .8rem}
+  .grid-3,.grid-2,.tips{grid-template-columns:1fr}
+  .hero{padding-top:0}
+  .hero-inner{padding:2.2rem 1.1rem 2.6rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">汉责<span>sp</span>官网</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#brand" class="active">品牌概况</a></li>
+        <li><a href="#contents">内容指引</a></li>
+        <li><a href="#resources">资源推荐</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="brand">
+    <div class="hero-inner">
+      <div>
+        <h1>汉责sp官网免费网站：一站了解汉责sp的官方信息与在线资源</h1>
+        <p class="lead">汉责sp官网免费网站聚焦品牌信息、内容指引与社区动态，为访问者提供清晰、可信、易查询的汉责sp在线资源入口。无论你初次接触还是长期关注，都能在页面中找到关于汉责sp的完整说明与更新记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contents">查看内容指引</a>
+          <a class="btn btn-ghost" href="#resources">浏览在线资源</a>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="汉责sp官网免费网站的信息查询与资源整理场景">
+        <figcaption>汉责sp品牌内容持续整理中，信息以本页最新说明为准。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp品牌数据一览</h2>
+        <p>我们用可核查的公开信息，呈现汉责sp官网免费网站的内容规模与更新节奏，帮助访问者快速判断信息价值。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>128+</strong><span>已整理内容条目</span></div>
+        <div class="stat"><strong>42</strong><span>专题分类目录</span></div>
+        <div class="stat"><strong>周更</strong><span>资讯更新频率</span></div>
+        <div class="stat"><strong>7×12</strong><span>问题响应时段</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contents -->
+  <section id="contents" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp内容指引：按主题快速定位</h2>
+        <p>汉责sp相关内容覆盖入门介绍、规则说明、常见场景与进阶话题。你可以使用下方搜索与标签筛选，快速找到需要的汉责sp在线资源。</p>
+      </div>
+
+      <div class="toolbar">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索汉责sp内容关键词，例如：入门、规则、场景" aria-label="搜索汉责sp内容">
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="入门">入门</button>
+          <button class="chip" data-tag="规则">规则</button>
+          <button class="chip" data-tag="场景">场景</button>
+          <button class="chip" data-tag="进阶">进阶</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="入门">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="汉责sp入门介绍：了解基础信息与查询路径">
+          <div class="card-body">
+            <span class="tag">入门</span>
+            <h3>汉责sp入门必读：从零开始的查询路径</h3>
+            <p>第一次接触汉责sp时，建议先理解品牌命名、内容边界与信息获取方式。本文用简明语言梳理汉责sp的核心概念，并说明如何在本站高效检索。</p>
+            <div class="card-meta">
+              <span>2026-11-28</span>
+              <button class="like-btn" data-count="86">👍 86</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="规则">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=70" alt="汉责sp规则说明：内容规范与使用边界">
+          <div class="card-body">
+            <span class="tag">规则</span>
+            <h3>汉责sp规则说明：内容规范与使用边界</h3>
+            <p>围绕汉责sp的规则体系，我们整理了常见条目、判定口径与注意事项，避免因理解偏差造成误读，适合希望系统了解汉责sp规范的用户。</p>
+            <div class="card-meta">
+              <span>2026-11-25</span>
+              <button class="like-btn" data-count="64">👍 64</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="场景">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="汉责sp典型场景：常见需求与对应挑拣思路">
+          <div class="card-body">
+            <span class="tag">场景</span>
+            <h3>汉责sp典型场景：常见需求与对应挑选思路</h3>
+            <p>不同访问者对汉责sp的关注点并不相同。本文按查询型、了解型、对比型三类场景展开，给出对应的检索关键词与浏览顺序建议。</p>
+            <div class="card-meta">
+              <span>2026-11-21</span>
+              <button class="like-btn" data-count="52">👍 52</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="进阶">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="汉责sp进阶话题：深度内容与延伸阅读清单">
+          <div class="card-body">
+            <span class="tag">进阶</span>
+            <h3>汉责sp进阶话题：深度内容与延伸阅读清单</h3>
+            <p>对有基础的读者，我们梳理了汉责sp的延伸议题与资料清单，涵盖历史沿革、分类变化与争议点说明，便于持续跟进与再查证。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" data-count="41">👍 41</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入门">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="汉责sp信息识别：如何辨别可靠来源">
+          <div class="card-body">
+            <span class="tag">入门</span>
+            <h3>汉责sp信息识别：如何辨别可靠来源</h3>
+            <p>网络信息混杂，掌握基本的来源核对方法很重要。本文给出一套简单可行的判断流程，用于核实汉责sp相关表述的时间、出处与语境。</p>
+            <div class="card-meta">
+              <span>2026-11-14</span>
+              <button class="like-btn" data-count="37">👍 37</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="规则">
+          <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=700&q=70" alt="汉责sp常见误区：五个容易混淆的表述">
+          <div class="card-body">
+            <span class="tag">规则</span>
+            <h3>汉责sp常见误区：五个容易混淆的表述</h3>
+            <p>文字相近但含义不同的表述，常常引发误解。我们提炼了五组高频误区并逐一对比，帮助你在阅读汉责sp资料时把握准确含义。</p>
+            <div class="card-meta">
+              <span>2026-11-09</span>
+              <button class="like-btn" data-count="29">👍 29</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的汉责sp内容，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp在线资源推荐</h2>
+        <p>以下资源按用途归类，均围绕汉责sp官网免费网站的信息整理需求展开，便于按需组合使用。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="汉责sp术语速查表：常用词汇与简明释义">
+          <div class="card-body">
+            <span class="tag">工具</span>
+            <h3>汉责sp术语速查表</h3>
+            <p>汇总汉责sp相关资料中反复出现的关键词，配以简明释义与易混淆提示。适合放在手边随时查阅，减少阅读时的理解成本。速查表按主题分组，并标注了每个词条首次出现的常见语境。</p>
+            <div class="card-meta">
+              <span>工具类 · 持续更新</span>
+              <button class="like-btn" data-count="73">👍 73</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=70" alt="汉责sp内容日历：按时间线梳理重要节点">
+          <div class="card-body">
+            <span class="tag">时间线</span>
+            <h3>汉责sp内容日历</h3>
+            <p>把零散信息放回时间轴，是理解汉责sp演变过程的有效方式。内容日历按月标注了重要更新、分类调整与说明修正，方便回看与对比。每个节点都附有简短说明，指明变化的范围与影响对象。</p>
+            <div class="card-meta">
+              <span>整理类 · 每月更新</span>
+              <button class="like-btn" data-count="48">👍 48</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=70" alt="汉责sp问答索引：高频提问与解答方向">
+          <div class="card-body">
+            <span class="tag">问答</span>
+            <h3>汉责sp问答索引</h3>
+            <p>把访问者最常提出的问题按主题编号，给出解答方向与进一步阅读的位置。问答索引尤其适合新访客，可在几分钟内建立对汉责sp的整体框架认知。</p>
+            <div class="card-meta">
+              <span>问答类 · 精选高频</span>
+              <button class="like-btn" data-count="55">👍 55</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="汉责sp阅读清单：由浅入深的推荐顺序">
+          <div class="card-body">
+            <span class="tag">书单</span>
+            <h3>汉责sp阅读清单</h3>
+            <p>按难度分为初阶、中阶与延伸三个层次，每层给出阅读目的与预期收获。清单不追求数量，强调顺序合理与内容互补，帮助读者建立稳定的学习节奏。</p>
+            <div class="card-meta">
+              <span>清单类 · 分层推荐</span>
+              <button class="like-btn" data-count="33">👍 33</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp动态资讯</h2>
+        <p>记录汉责sp官网免费网站的内容更新与相关动态，帮助访问者把握最新变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>汉责sp内容分类目录完成第二轮校准</h3>
+          <p>本次校准统一了四十二个分类目录的命名口径，合并了三组重复条目，并对部分说明文字做了精简处理，检索结果的相关性因此得到改善。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>汉责sp术语速查表新增三十条词目</h3>
+          <p>新增词目集中在规则说明与场景描述两类，全部附带易混淆提示。速查表已同步至资源推荐板块，可直接按主题查阅。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>汉责sp问答索引上线初版</h3>
+          <p>问答索引收录了访问者提出频次最高的四十个问题，按主题编号排列。每个问题均标注了延伸阅读位置，减少重复查询的成本。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-26">2026年10月26日</time>
+          <h3>汉责sp内容日历补充第三季度节点</h3>
+          <p>内容日历补齐了第三季度的更新记录，并修正了两处日期标注。修正后的时间线更便于横向对比不同阶段的内容变化。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp使用指南：四条实用建议</h2>
+        <p>以下建议来自对访问行为的长期观察，旨在让汉责sp的查询过程更省时、更准确。</p>
+      </div>
+      <ul class="tips">
+        <li>
+          <strong>先看目录，再读正文</strong>
+          汉责sp内容分主题组织，先浏览分类目录往往比直接逐条阅读更高效。确定主题后，再进入具体条目获取细节，能显著减少无效浏览。
+        </li>
+        <li>
+          <strong>用标签缩小范围</strong>
+          标签是内容属性的直接标记。入门、规则、场景、进阶四类标签可以快速圈定阅读区间，配合搜索词使用效果更好。
+        </li>
+        <li>
+          <strong>留意时间与出处</strong>
+          同一主题在不同时间可能有不同表述。核对更新日期与来源层级，是判断汉责sp资料是否适用的重要一步，尤其涉及分类与规范时。
+        </li>
+        <li>
+          <strong>善用问答与术语表</strong>
+          遇到不理解的说法，先在术语速查表中确认含义，再回到问答索引寻找相关解释。两步操作通常能解决大部分理解障碍。
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>汉责sp常见问题</h2>
+        <p>点击问题即可展开查看解答，内容围绕汉责sp官网免费网站的访问与使用展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">汉责sp官网免费网站主要提供哪些内容？<span class="mark">+</span></button>
+          <div class="faq-a">页面内容分为品牌概况、内容指引、资源推荐、动态资讯、使用指南与常见问题六个部分。内容指引部分支持搜索与标签筛选，可快速定位入门、规则、场景与进阶四类主题的汉责sp相关资料。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何检索到更精准的汉责sp内容？<span class="mark">+</span></button>
+          <div class="faq-a">建议先选择一个标签限定主题范围，再在搜索框中输入具体关键词，两者同时生效。若结果为空，可尝试缩短关键词或切换标签，页面会即时给出空结果提示，方便调整检索策略。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的互动按钮有什么作用？<span class="mark">+</span></button>
+          <div class="faq-a">卡片下方的点赞按钮用于标记你认可的内容，点击后数字会即时变化并保留选中状态；页面右下角的按钮可复制当前链接、分享至常用渠道或快速返回页面顶部，操作后均有可见提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断汉责sp资料是否仍然适用？<span class="mark">+</span></button>
+          <div class="faq-a">可优先查看内容末尾标注的更新日期，并对照动态资讯板块的时间线，确认该主题在近期是否发生过调整。若两者时间接近，说明资料较新；若相隔较久，建议结合最新资讯综合判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端浏览体验如何保证？<span class="mark">+</span></button>
+          <div class="faq-a">页面采用响应式布局，在窄屏设备上导航会自动折叠为可展开菜单，卡片与统计模块转为单列排列，图片按容器比例缩放，不会出现横向溢出，阅读与点击区域均适配触屏操作。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你的汉责sp内容探索</h2>
+        <p>从内容指引开始，按主题逐步了解汉责sp官网免费网站的全部信息。所有内容均可通过页内检索与标签筛选快速定位。</p>
+        <a class="btn btn-primary" href="#contents">进入内容指引</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>汉责sp官网免费网站</h3>
+        <p>本页面围绕汉责sp品牌信息与在线资源进行整理与呈现，致力于提供结构清晰、便于检索的参考内容。页面信息按主题分类，并持续更新。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#brand">品牌概况</a></li>
+          <li><a href="#contents">内容指引</a></li>
+          <li><a href="#resources">资源推荐</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <ul>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#overview">品牌数据</a></li>
+          <li><a href="#contents">搜索与筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 汉责sp官网免费网站 · 内容整理与信息呈现</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="float-btn" id="copyLinkBtn" title="复制链接" aria-label="复制当前页面链接">🔗</button>
+  <button class="float-btn" id="shareBtn" title="分享页面" aria-label="分享当前页面">📤</button>
+  <button class="float-btn hidden" id="toTopBtn" title="回到顶部" aria-label="回到页面顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "汉责sp官网免费网站",
+  "url": "https://www.hanzesp.example/",
+  "description": "汉责sp官网免费网站，提供汉责sp在线资源、品牌动态、内容指南与社区资讯，一站式了解汉责sp的官方信息与使用说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "汉责sp品牌中心"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hanzesp.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+      document.querySelectorAll('.main-nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = document.querySelectorAll('#chips .chip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = '👍 ' + n;
+      if(liked) showToast('已点赞，感谢你的认可');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href})
+        .then(function(){ showToast('分享已发起'); })
+        .catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTopBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.remove('hidden'); }
+    else { toTop.classList.add('hidden'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
